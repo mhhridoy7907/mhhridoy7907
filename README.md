@@ -181,27 +181,3 @@ My goal is to create innovative AI-powered tools that make everyday tasks smarte
 **Let's collaborate and build something amazing together!** 🚀
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
