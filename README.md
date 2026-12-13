@@ -79,6 +79,8 @@ My goal is to create innovative AI-powered tools that make everyday tasks smarte
 
 ## 🎓 Education & Certifications
 
+
+
 ### 🏫 Academic Background
 
 | Degree | Institute | Year | Status |
