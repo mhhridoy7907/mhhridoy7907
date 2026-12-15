@@ -127,6 +127,8 @@ My goal is to create innovative AI-powered tools that make everyday tasks smarte
 
 ## 💡 Skills & Competencies
 
+
+
 ### IT Skills
 - **Web Development:** HTML5, CSS3, JavaScript, PHP, SQL, REST APIs
 - **Mobile Development:** Flutter, Android Studio
