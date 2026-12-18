@@ -171,9 +171,9 @@ My goal is to create innovative AI-powered tools that make everyday tasks smarte
 
 ---
 
-
-
 ## 🌐 Connect With Me
+
+
 
 <div align="center">
 
