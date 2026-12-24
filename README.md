@@ -109,6 +109,8 @@ My goal is to create innovative AI-powered tools that make everyday tasks smarte
   <img src="certifi/mh2 hridoy (3).jpeg" alt="Certification 2" width="45%"/>
 </div>
 
+
+
 <div align="center">
   <img src="certifi/mh2 hridoy (4).jpeg" alt="Certification 3" width="45%"/>
   <img src="certifi/mh2 hridoy (5).jpeg" alt="Certification 4" width="45%"/>
