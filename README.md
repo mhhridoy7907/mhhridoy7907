@@ -153,6 +153,8 @@ My goal is to create innovative AI-powered tools that make everyday tasks smarte
 
 ## 🚀 Featured Projects
 
+
+
 <div align="center">
 
 | Project | Description | Status |
